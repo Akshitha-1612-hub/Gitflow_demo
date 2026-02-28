@@ -5,3 +5,4 @@ Release 0.1 bug fixes
 Critical production bug fixed
 Login Feature
 Release 0.1 fixes
+Critical Fix
